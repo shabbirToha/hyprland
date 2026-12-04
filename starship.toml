@@ -128,14 +128,14 @@ up_to_date = ' '
 [git_commit]
 commit_hash_length = 5
 tag_symbol = ' '
-format = '[  $hash $tag](fg:primary bg:pink)[](fg:pink bg:background)'
+format = '[  $hash $tag](fg:primary bg:pink)[](fg:pink)'
 disabled = false
 only_detached = false
 tag_disabled = false
 
 [git_state]
 disabled = false
-format = '[─](fg:current_line)[](fg:red bg:background)[$state ](fg:primary bg:red)[$progress_current/$progress_total](fg:primary bg:red)[](fg:red bg:background)'
+format = '[─](fg:current_line)[](fg:red bg:background)[$state ](fg:primary bg:red)[$progress_current/$progress_total](fg:primary bg:red)[](fg:red)'
 rebase = ''
 merge = ''
 revert = '󰕌'
