@@ -164,8 +164,8 @@ hl.window_rule({
 
 hl.window_rule({
 	match = {
-		class = "^(firefox|google-chrome|brave|Brave|brave-browser|Brave-browser|chromium)$",
-		title = ".*YouTube.*",
+		class = "^(firefox|google-chrome|brave|Brave|brave-browser|Brave-browser|chromium|helium|helium-browser)$",
+		title = ".*(YouTube|Facebook|TikTok).*",
 	},
 	opacity = "1.0 override 1.0 override",
 })

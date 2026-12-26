@@ -15,15 +15,15 @@ end
 
 -- Window manipulation
 hl.bind(mainMod .. " + Q", hl.dsp.window.close())
-hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.fullscreen({ mode = "maximized" }))
+hl.bind("ALT+ F", hl.dsp.window.fullscreen({ mode = "maximized" }))
 hl.bind(mainMod .. " + ALT + Space", function()
 	-- Toggle floating
 	hl.dispatch(hl.dsp.window.float({ action = "toggle" }))
 
 	-- Resize window (width x height)
 	hl.dispatch(hl.dsp.window.resize({
-		x = 700,
-		y = 700,
+		x = 660,
+		y = 660,
 		relative = false,
 	}))
 
@@ -108,6 +108,7 @@ end, { repeating = true })
 
 hl.bind(mainMod .. " + Return", hl.dsp.exec_cmd(launchPrefix .. TERMINAL))
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(launchPrefix .. "brave"))
+hl.bind(mainMod .. " + SHIFT + B", hl.dsp.exec_cmd(launchPrefix .. "helium-browser"))
 hl.bind(mainMod .. " + Z", hl.dsp.exec_cmd(launchPrefix .. "firefox"))
 hl.bind(mainMod .. " + T", hl.dsp.exec_cmd(launchPrefix .. "Telegram"))
 hl.bind(mainMod .. " + N", hl.dsp.exec_cmd(launchPrefix .. TERMINAL .. " -e nvim"))
