@@ -15,8 +15,21 @@ end
 
 -- Window manipulation
 hl.bind(mainMod .. " + Q", hl.dsp.window.close())
-hl.bind(mainMod .. " + ALT + Space", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.fullscreen({ mode = "maximized" }))
+hl.bind(mainMod .. " + ALT + Space", function()
+	-- Toggle floating
+	hl.dispatch(hl.dsp.window.float({ action = "toggle" }))
+
+	-- Resize window (width x height)
+	hl.dispatch(hl.dsp.window.resize({
+		x = 700,
+		y = 700,
+		relative = false,
+	}))
+
+	-- Center on screen
+	hl.dispatch(hl.dsp.window.center())
+end)
 hl.bind(mainMod .. " + SHIFT + J", hl.dsp.layout("togglesplit"))
 hl.bind(mainMod .. " + SHIFT + I", hl.dsp.window.pseudo())
 
