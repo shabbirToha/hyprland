@@ -15,7 +15,7 @@ end
 
 -- Window manipulation
 hl.bind(mainMod .. " + Q", hl.dsp.window.close())
-hl.bind("ALT+ F", hl.dsp.window.fullscreen({ mode = "maximized" }))
+hl.bind("ALT+ F", hl.dsp.window.fullscreen({ mode = "fullscreen" }))
 hl.bind(mainMod .. " + ALT + Space", function()
 	-- Toggle floating
 	hl.dispatch(hl.dsp.window.float({ action = "toggle" }))
@@ -109,7 +109,6 @@ end, { repeating = true })
 hl.bind(mainMod .. " + Return", hl.dsp.exec_cmd(launchPrefix .. TERMINAL))
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(launchPrefix .. "brave"))
 hl.bind(mainMod .. " + SHIFT + B", hl.dsp.exec_cmd(launchPrefix .. "helium-browser"))
-hl.bind(mainMod .. " + Z", hl.dsp.exec_cmd(launchPrefix .. "firefox"))
 hl.bind(mainMod .. " + T", hl.dsp.exec_cmd(launchPrefix .. "Telegram"))
 hl.bind(mainMod .. " + N", hl.dsp.exec_cmd(launchPrefix .. TERMINAL .. " -e nvim"))
 hl.bind(mainMod .. " + S", hl.dsp.exec_cmd(launchPrefix .. "subl"))
@@ -188,3 +187,6 @@ hl.bind(
 	mainMod .. " + SHIFT + R",
 	hl.dsp.exec_cmd("noctalia msg plugin alexander/screen-toolkit:service all recordStop")
 )
+
+-- Noctalia Hyprland Layout Switcher
+hl.bind(mainMod .. " + O", hl.dsp.exec_cmd(noctCall .. "plugin maddingo/hypr-layout-switcher:poller all cycle"))
